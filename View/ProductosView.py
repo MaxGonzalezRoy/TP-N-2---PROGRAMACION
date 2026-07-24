@@ -4,7 +4,6 @@ from tkinter import messagebox, ttk
 
 import customtkinter as ctk
 
-
 class ProductosView:
 
     def __init__(self, ventana_principal, producto_modelo):
@@ -49,7 +48,7 @@ class ProductosView:
 
         self.entrada_id = ctk.CTkEntry(
             master=formulario,
-            placeholder_text="Ejemplo: 1"
+            placeholder_text="Ejemplo: coloca aqui el ID"
         )
         self.entrada_id.grid(
             row=0,

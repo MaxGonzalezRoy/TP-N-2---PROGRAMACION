@@ -103,7 +103,5 @@ class MainView:
         )
 
     def iniciar(self):
-        """Inicia el bucle principal de eventos."""
-
         self.navegacion("Productos", ProductosView)
         self.ventana.mainloop()
